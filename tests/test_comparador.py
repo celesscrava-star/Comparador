@@ -20,3 +20,7 @@ def test_ordenar_por_precio():
         ("Tienda C", 1050.00),
         ("Tienda A", 1200.50),
     ]
+
+
+def test_ordenar_por_precio_lista_vacia():
+    assert ordenar_por_precio({}) == []
